@@ -1,4 +1,4 @@
-# 周易排盘与八字源码 | JavaScript Bazi & Chinese Metaphysics
+# 周易占卜排盘与八字源码 | JavaScript Bazi & Chinese Metaphysics
 
 [简体中文](README.md) | [繁體中文](README.zh-TW.md) | [English](README.en.md) | [产品网站](https://deeptexas-ai.github.io/Zhouyi-Bagua-Divination-Source-Code/)
 
